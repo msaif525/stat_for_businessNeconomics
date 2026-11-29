@@ -17,11 +17,10 @@ book:
   cover-image: cover3.jpg
   cover-image-alt: "Cover of Statistics for Business and Economics"
 
-  # --- Site / repository (book projects take these under `book:`, not `website:`)
   site-url: "https://msaif525.github.io/stat_for_businessNeconomics/"
   repo-url: "https://github.com/msaif525/stat_for_businessNeconomics"
   repo-branch: main
-  repo-actions: [source, issue]   # "issue" lets readers report errors
+  repo-actions: [source, issue]
   downloads: [pdf, epub]
   sharing: [twitter, facebook, linkedin]
 
@@ -54,7 +53,7 @@ book:
     - 8sampling_and_sampling_distributions.qmd
     - 9estimation.qmd
     - 10hypothesis_test.qmd
-    - 11hypothesis_test_two_pop.qmd   # rename recommended
+    - 11hypothesis_test_two_pop.qmd
     - 12ANOVA_oneway.qmd
     - 13Chi_squaredTest.qmd
     - 14Correlation.qmd
@@ -68,10 +67,10 @@ link-citations: true
 number-sections: true
 
 execute:
-  echo: false          # needed for code-fold to have any effect in HTML
+  echo: false          # hide all R code in HTML, PDF and EPUB
   warning: false
   message: false
-  freeze: auto        # re-run code only when a chapter's source changes
+  freeze: auto         # after changing echo, delete _freeze/ and re-render
 
 format:
   html:
@@ -86,9 +85,6 @@ format:
       gutter-width: 1.5rem
     toc: true
     toc-depth: 3
-    code-fold: false
-    code-summary: "Show R code"
-    code-copy: true
     reference-location: margin
     lightbox: true
     smooth-scroll: true
@@ -110,11 +106,9 @@ format:
     colorlinks: true
     include-in-header: footer.tex
     include-before-body: cover.tex
-    echo: false        # keep code out of the printed book
 
   epub:
     cover-image: cover3.jpg
     toc: true
-    echo: false
 
 editor: visual

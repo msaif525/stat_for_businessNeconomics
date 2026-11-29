@@ -3,6 +3,7 @@ output: html_document
 editor_options: 
   chunk_output_type: console
 ---
+
 # Correlation and Simple Linear Regression
 
 In real world we often observe that a change in one variable is associated with the change in another variable.
@@ -18,12 +19,11 @@ To understand the nature and to measure the **linear relationship (correlation)*
 
 A **scatter plot** shows the relationship between two quantitative variables measured for the same individuals. The values of one variable appear on the horizontal axis, and the values of the other variable appear on the vertical axis. Each individual in the data appears as a point on the graph.
 
-- A scatterplot *displays* the strength, direction, and form of the relationship between two quantitative variables (*see* @fig-scatter or @fig-scatter_exmpl).
-
+- A scatterplot *displays* the strength, direction, and form of the relationship between two quantitative variables (*see* @fig-scatter_exmpl).
 
 ```{r}
 #| label: fig-scatter_exmpl
-#| fig-cap: Types of correlations that can be represented using a scatter plot
+#| fig-cap: "Types of correlations that can be represented using a scatter plot"
 #| fig-height: 8
 
 library(ggplot2)
@@ -105,7 +105,6 @@ final_plot <- p_linear / (p_quad | p_circ) +
 
 print(final_plot)
 ```
-
 
 Lets draw a scatter plot for the following data.
 
