@@ -559,7 +559,7 @@ $$E(Y_i/x_i)=\beta_0+\beta_1 x_i $$ {#eq-expectedprf}
 
 From sample data we have to estimate $E(y_i/x_i)$ which is equivalent to estimate $\beta_0$ and $\beta_1$.
 
-### Ordinary least square (OLS) estimate of $E(y_i/x_i)$
+### Ordinary least square (OLS) estimate of $E(Y_i/x_i)$
 
 Let we have $n$ pairs of sample data: $\{X,Y\}=\{ (x_1,y_1), (x_2,y_2),..., (x_n, y_n) \}$. From the sample data suppose the **estimated regression line of** $E(Y_i/x_i)$ **is**
 
