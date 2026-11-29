@@ -37,7 +37,7 @@ To develop or state null and alternative hypothesis, at first we have to clearly
 ::: text-center
 $H_0:\mu=1.5$
 
-$\ \ \ \ \ \ \ \ \ \ \ \ \ \  H_1: \mu>1.5 \ \ (claim)$
+$H_1: \mu>1.5 \ \ (claim)$
 :::
 
 **Example 2:** A local courier service claims that they deliver a ordered product within 30 minutes on average.
@@ -47,7 +47,7 @@ $\ \ \ \ \ \ \ \ \ \ \ \ \ \  H_1: \mu>1.5 \ \ (claim)$
 ::: text-center
 $H_0: \mu=30$
 
-$\ \ \ \ \ \ \ \ \ \ \ \ \ \ H_1: \mu<30 \ \ (claim)$
+$H_1: \mu<30 \ \ (claim)$
 :::
 
 **Example 3:** A sports drink maker claims that the mean calorie content of its beverages is 72 calories per serving.
@@ -55,7 +55,7 @@ $\ \ \ \ \ \ \ \ \ \ \ \ \ \ H_1: \mu<30 \ \ (claim)$
 **Hypothesis:**
 
 ::: text-center
-$\ \ \ \ \ \ \ \ \ \ \ \ \ \ H_0: \mu=72 \ \ (claim)$
+$H_0: \mu=72 \ \ (claim)$
 
 $H_1: \mu \ne 72$
 :::
@@ -76,7 +76,7 @@ While testing a statistical hypothesis concerning population parameter we commit
 
 - **Type II error** occurs when we **FAIL to reject** a **FALSE** $H_0$
 
-- The **Level of significance** is the probability of comiting **Type** **I error**. It is denoted by $\alpha$.
+- The **Level of significance** is the probability of committing **Type** **I error**. It is denoted by $\alpha$.
 
 $$\alpha= P(Type \ \ I \ \ error)$$
 
@@ -286,18 +286,19 @@ Where $\chi^2 _0$ follows the $\chi^2$-distribution with degrees of freedom $\nu
 
 **Decision rule for rejecting** $H_0$**:**
 
-| Alternative hypothesis | Rejection rule |
-|----|----|
-| $H_1:\sigma^2<\sigma^2_0$ | $\chi^2_0<\chi^2_{1-\alpha}$ |
-| $H_1:\sigma^2>\sigma^2_0$ | $\chi^2_0>\chi^2_{\alpha}$ |
-| $H_1: \sigma^2 \ne \sigma^2_0$ | $\chi^2_0<\chi^2_{1-\alpha/2}$ OR $\chi^2_0>\chi^2_{\alpha/2}$ |
++-----------------------------------+----------------------------------------------------------------+
+| Alternative hypothesis            | Rejection rule                                                 |
++===================================+================================================================+
+| $H_1:\sigma^2<\sigma^2_0$         | $\chi^2_0<\chi^2_{1-\alpha}$                                   |
++-----------------------------------+----------------------------------------------------------------+
+| $H_1:\sigma^2>\sigma^2_0$         | $\chi^2_0>\chi^2_{\alpha}$                                     |
++-----------------------------------+----------------------------------------------------------------+
+| $H_1: \sigma^2 \ne \sigma^2_0$    | $\chi^2_0<\chi^2_{1-\alpha/2}$ OR $\chi^2_0>\chi^2_{\alpha/2}$ |
++-----------------------------------+----------------------------------------------------------------+
 
 **Problem :** A manufacturer of car batteries claims that the life of the company’s batteries is approximately normally distributed with a standard deviation equal to 0.9 year. If a random sample of 10 of these batteries has a standard deviation of 1.2 years, do you think that $\sigma$ \>0.9 year? Use a 0.05 level of significance.
 
 **Problem :** The content of containers of a particular lubricant is known to be normally distributed with a variance of 0.03 liter. A random sample of 10 containers are `10.2, 9.7, 10.1, 10.3, 10.1, 9.8, 9.9, 10.4, 10.3, and 9.8` liters. Test the hypothesis that $\sigma^2=0.03$ against the alternative that $\sigma^2 \ne 0.03$.\
-\
-\
-\
 
 ## Hypothesis test of a Population proportion
 

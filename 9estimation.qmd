@@ -16,21 +16,21 @@ In previous chapter we discuss the sampling properties of the sample mean and va
 
 - The numerical value obtained for , is called the **point estimate**.
 
-+-------------------------------+----------+---------------------------------------------------------------------------------------+
-| Population parameter          | Symbol   | Point estimator                                                                       |
-+===============================+:========:+:=====================================================================================:+
-| Population mean               | $\mu$    | Sample mean,                                                                          |
-|                               |          |                                                                                       |
-|                               |          | $\bar X=\frac{\sum x}{n}$                                                             |
-+-------------------------------+----------+---------------------------------------------------------------------------------------+
-| Population standard deviation | $\sigma$ | Sample standard deviation,                                                            |
-|                               |          |                                                                                       |
-|                               |          | $S=\sqrt{\frac{\sum(x-\bar x)^2}{n-1}}=\sqrt {\frac{\sum x^2 -n\cdot \bar x^2}{n-1}}$ |
-+-------------------------------+----------+---------------------------------------------------------------------------------------+
-| Population proportion         | $p$      | Sample proportion,                                                                    |
-|                               |          |                                                                                       |
-|                               |          | $\hat p=\frac{\# \ \ of \ \  outcomes\ \ of  \ \ interest }{n}$                       |
-+-------------------------------+----------+---------------------------------------------------------------------------------------+
++-------------------------------+------------+---------------------------------------------------------------------------------------+
+| Population parameter          | Symbol     | Point estimator                                                                       |
++===============================+:==========:+:=====================================================================================:+
+| Population mean               | $\mu$      | Sample mean,                                                                          |
+|                               |            |                                                                                       |
+|                               |            | $\bar X=\frac{\sum x}{n}$                                                             |
++-------------------------------+------------+---------------------------------------------------------------------------------------+
+| Population standard deviation | $\sigma$   | Sample standard deviation,                                                            |
+|                               |            |                                                                                       |
+|                               |            | $S=\sqrt{\frac{\sum(x-\bar x)^2}{n-1}}=\sqrt {\frac{\sum x^2 -n\cdot \bar x^2}{n-1}}$ |
++-------------------------------+------------+---------------------------------------------------------------------------------------+
+| Population proportion         | $p$        | Sample proportion,                                                                    |
+|                               |            |                                                                                       |
+|                               |            | $\hat p=\frac{\# \ \ of \ \  outcomes\ \ of  \ \ interest }{n}$                       |
++-------------------------------+------------+---------------------------------------------------------------------------------------+
 
 : Some common population parameters and their estimators
 
@@ -122,7 +122,7 @@ In other word,
 $$\lim_{n\rightarrow\infty} Var(\hat {\theta})=0$$\
 :::
 
-**Problem 9.3** [@anderson2020] A simple random sample of 30 managers and the corresponding data on annual salary and management training program participation are as shown in @tbl-tab9.2
+**Problem 9.3** [@anderson2020] A simple random sample of 30 managers and the corresponding data on annual salary and management training program participation are as shown in @tbl-tab9_2
 
 | Annual Salary (\$000) | Management Training Program |
 |:---------------------:|:---------------------------:|
@@ -157,7 +157,7 @@ $$\lim_{n\rightarrow\infty} Var(\hat {\theta})=0$$\
 |         55.86         |             Yes             |
 |         57.31         |             No              |
 
-: Annual Salary and Training Program Status for a Simple Random Sample of 30 EAI Managers
+: Annual Salary and Training Program Status for a Simple Random Sample of 30 EAI Managers {#tbl-tab9_2}
 
 a\) **Compute** *sample mean* and *standard deviation* of annual salary (\$) of a random sample of 30 EAI managers.
 
