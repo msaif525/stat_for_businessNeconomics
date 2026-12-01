@@ -358,7 +358,7 @@ Let, Y={Yes} and N={No}.
 The joint probability table with marginal probability table is given below:
 
 |                  |  **A**   |  **B**   |  **C**   | **D (Below C)** | **Row total** |
-|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
+|:----------------:|:--------:|:--------:|:--------:|:---------------:|:-------------:|
 |      **Y**       |   0.12   |   0.06   |   0.12   |      0.02       |   **0.32**    |
 |      **N**       |   0.13   |   0.21   |   0.26   |      0.08       |   **0.68**    |
 | **Column total** | **0.25** | **0.27** | **0.38** |    **0.10**     |   **1.00**    |
@@ -568,7 +568,7 @@ d.  Apply Bayes’ theorem to compute $P(A_1 | B)$ and $P(A_2 | B)$.
 
 a\) If a randomly selected transaction triggers a security alert, what is the probability that the transaction is fraudulent?
 
-b\) If a randomly selected transaction does not trigger a security alert, what is the probability that the transaction is fraudulent? \
+b\) If a randomly selected transaction does not trigger a security alert, what is the probability that the transaction is fraudulent?\
 
 4.12) [@lind2012,page 171] The Ludlow Wildcats baseball team, a minor league team in the Cleveland Indians organization, plays 70 percent of their games at night and 30 percent during the day. The team wins 50 percent of their night games and 90 percent of their day games. According to today’s newspaper, they won yesterday. What is the probability the game was played at night?
 
