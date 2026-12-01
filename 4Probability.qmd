@@ -8,9 +8,9 @@ editor_options:
 
 A probability is the chance, or likelihood, that a particular event will occur. These are examples of events representing typical probability-type questions:
 
--   How many customers will arrive in a super shop in next 30 minutes?
+- How many customers will arrive in a super shop in next 30 minutes?
 
--   What is probability that a stock price will rise or fall?
+- What is probability that a stock price will rise or fall?
 
 To answer these kind of questions in the face of uncertainty we need to study probability. To answer these type of questions which are raised in real life; at first we have to learn some basic concepts of probability.
 
@@ -26,9 +26,9 @@ A **sample space** is the collection of all outcomes of a random experiment. The
 
 **Example 4.2:**
 
--   If we toss a coin then the sample space is: $S=\{H,T\}$
+- If we toss a coin then the sample space is: $S=\{H,T\}$
 
--   If we toss 2 coins then the sample space is: $S=\{HH,HT,TH,TT\}$
+- If we toss 2 coins then the sample space is: $S=\{HH,HT,TH,TT\}$
 
 ## Event
 
@@ -52,9 +52,9 @@ The occurrence of one event means that none of the other events can occur at the
 
 **Example 4.4:**
 
--   The variable “Employment status” presents mutually exclusive outcomes, *employed* and *unemployed*. An employee selected at random is either male or female but cannot be both.
+- The variable “Employment status” presents mutually exclusive outcomes, *employed* and *unemployed*. An employee selected at random is either male or female but cannot be both.
 
--   A manufactured part is acceptable or unacceptable. The part cannot be both acceptable and unacceptable at the same time.
+- A manufactured part is acceptable or unacceptable. The part cannot be both acceptable and unacceptable at the same time.
 
 ## Collectively Exhaustive
 
@@ -132,24 +132,38 @@ $\therefore P(B)=\frac{n(B)}{n(\Omega)}=\frac{15}{45}=\frac{1}{3}$.
 **Formula for Empirical Probability:**
 
 $$
-P(E)=\frac{Number\ \ of  \ \ times \ \ the\ \  event\ \  occurs}{Total \ \ number\ \  of \ \ trials}
+P(E)=\mathrm{\frac{Number\ \ of  \ \ times \ \ the\ \  event\ \  occurs}{Total  \ \ trials \ \ conducted}}
 $$
 
 Where:
 
--   $P(E)$ is the probability of the event $E$,
+- $P(E)$ is the probability of the event $E$,
 
--   The numerator is the count of occurrences of the event, and
+- The numerator is the count of occurrences of the event, and
 
--   The denominator is the total number of trials or observations.
+- The denominator is the total number of trials or observations.
 
-**Example 4.7:** Suppose in a class there are 30 students; 20 are male and 10 are females. If a student is selected at random what is the probability that he is a male?
+**Example 4.7:** Suppose a coin is tossed 10 times and the outcomes are listed below:
 
-[Solution:]{.underline} Let, $E_1=$ set of male students and $E_2=$ set of female students. And, $S=$ set of all students
+| Trial | Outcome |
+|:-----:|:-------:|
+|   1   |    T    |
+|   2   |    H    |
+|   3   |    H    |
+|   4   |    H    |
+|   5   |    T    |
+|   6   |    H    |
+|   7   |    T    |
+|   8   |    H    |
+|   9   |    H    |
+|  10   |    T    |
 
-So, probability that a male student is selected is: $$
-P(E_1)=\frac{n(E_1)}{n(S)}=\frac{20}{30}=0.66667\approx 0.67
-$$ *Interpretation* There is almost $67\%$ chance that the selected student will be male.
+So the empirical probability of having a HEAD is :\
+$$
+P(H)=\frac{6}{10}=0.6
+$$
+
+**Note:** The main issue of Empirical probability is- *"How many trials do we actually need?"* For better result we need sufficiently large number of trials.
 
 ## Properties of Probability Laws
 
@@ -223,11 +237,11 @@ If two events A and B are independent, the probability that both of them occur i
 
 $$ P(A\cap B)=P(A) P(B) $$
 
--   **Corollary:** If A and B are independent events then their complement events also be independent that is,
+- **Corollary:** If A and B are independent events then their complement events also be independent that is,
 
 $$ P(A^C\cap B^C)=P(A^C) P(B^C) $$
 
--   **Independence Rule for Multiple events:**
+- **Independence Rule for Multiple events:**
 
 $$ P(A\cap B \cap C )=P(A) P(B) P(C)  $$
 
@@ -270,7 +284,7 @@ The probability of the intersection is called the joint probability that is $P(A
 | **Male**   |   460    |     40     |
 | **Female** |   140    |    260     |
 
-: Categorization of the Adults in a Small Town {#tbl-table1}
+: Categorization of the Adults in a Small Town
 
 **Question i:** Construct a joint probability table
 
@@ -291,7 +305,7 @@ Here $n(S)=900$. Now divide all cell frequency by $900$ and round to 2 decimal p
 | **A~1~** | 0.51 | 0.04 |
 | **A~2~** | 0.16 | 0.29 |
 
-: Joint probability table {#tbl-table4}
+: Joint probability table
 
 **Joint probability:** In @tbl-table4 the joint probabilities are:
 
@@ -313,9 +327,11 @@ iii) $P(B_1)=0.51+0.16=0.67$
 
 iv) $P(B_2)=0.04+0.29=0.33$
 
-From a joint probability table we cab also compute **conditional probabilities**. For example,
+From a joint probability table we can also compute **conditional probabilities**. For example,
 
 $P(A_1|B_1)=\frac{P(A_1\cap B_1)}{P(B_1)}=\frac{0.51}{0.67}\approx 0.7612$
+
+[**Also compute**]{.underline} $P(A_1 \cup B_1)$ and $P(A_2' \cap B_2' )$
 
 ## Independent Events in Joint probability table
 
@@ -391,6 +407,7 @@ b.  Compute $P(B_1|A_2)$.
 
 a.  Compute $P(A_1 \ \ or \ \ A_2)$.
 b.  Compute $P(A_2\ \ or \ \ B_2)$.
+c.  Compute $P(A_2' \ \ and \ \ B_2')$
 
 4.7) A survey was conducted among 100 college students about their preferred study method and performance in exams.
 
@@ -405,7 +422,7 @@ b.  **Compute** the probability that a randomly selected student did group study
 
 c.  **Find** the probability that a student prefers Self Study, regardless of score.
 
-d.  **Determine** the probability that a student either got a High Score or prefers Group Study.
+d.  **Determine** the probability that a student *either* got a High Score or prefers Group Study.
 
 e.  Given that a student scored Low, what is the probability they did group study?
 
@@ -424,13 +441,15 @@ a.  What is the probability that a customer is high income and bought multiple t
 
 b.  What is the probability that a customer is from the low-income group?
 
-c.  What is the probability that a customer is either high income or bought multiple times?
+c.  What is the probability that a customer is *either* from high income or bought multiple times?
 
-d.  What is the probability that a customer is high income, given that they bought multiple times?
+d.  What is the probability that a customer is *neither* from low income *nor* bought once?
 
-e.  What is the probability that a customer bought once, given that they are low income?
+e.  What is the probability that a customer is high income, given that they bought multiple times?
 
-f.  Are income level and purchasing behavior independent?
+f.  What is the probability that a customer bought once, given that they are low income?
+
+g.  Are income level and purchasing behavior independent?
 
 4.9) A firm has classified its customers in two ways: (1) according to whether the account is overdue and (2) whether the account is new (less than 12 months) or old. An analysis of the firm’s records provided the input for the following table of joint probabilities.
 
@@ -490,9 +509,9 @@ $$
 P(A_1 \cup A_2 \cup A_3)=1
 $$
 
--   The *prior* probabilities are $P(A_1)$, $P(A_2)$ and $P(A_3)$.
+- The *prior* probabilities are $P(A_1)$, $P(A_2)$ and $P(A_3)$.
 
--   The *likelihood/conditional* probabilities are $P(B|A_1)$, $P(B|A_2)$ and $P(B|A_3)$(see @fig-venn).
+- The *likelihood/conditional* probabilities are $P(B|A_1)$, $P(B|A_2)$ and $P(B|A_3)$(see @fig-venn).
 
 ![](venn.png){#fig-venn fig-align="center" width="366"}
 
@@ -533,21 +552,39 @@ c.  Compute $P(B)$.
 
 d.  Apply Bayes’ theorem to compute $P(A_1 | B)$ and $P(A_2 | B)$.
 
-4.10) [@lind2012,page 171] The Ludlow Wildcats baseball team, a minor league team in the Cleveland Indians organization, plays 70 percent of their games at night and 30 percent during the day. The team wins 50 percent of their night games and 90 percent of their day games. According to today’s newspaper, they won yesterday. What is the probability the game was played at night?
+4.10) **Loan default risk:** Two types of customers are observed in a banking service: default customers (5%) and non-default customers (95%). It is known from prior experience that only 20% of default customers pay their loan within a given period, whereas 85% of non-default customers pay their loan within that same period.
 
-4.11) [@lind2012,page 171] Dr. Stallter has been teaching basic statistics for many years. She knows that 80 percent of the students will complete the assigned problems. She has also determined that among those who do their assignments, 90 percent will pass the course. Among those students who do not do their homework, 60 percent will pass. Mike Fishbaugh took statistics last semester from Dr. Stallter and received a passing grade. What is the probability that he completed the assignments?
+\(a\) Correctly identify the priors and conditional events.
 
-4.12) [@anderson2011] A local bank reviewed its credit card policy with the intention of recalling some of its credit cards. In the past approximately 5% of cardholders defaulted, leaving the bank unable to collect the outstanding balance. Hence, management established a prior probability of .05 that any particular cardholder will default. The bank also found that the probability of missing a monthly payment is .20 for customers who do not default. Of course, the probability of missing a monthly payment for those who default is 1.
+\(b\) Show these information (Probabilities) in a TREE diagram.
+
+\(c\) Suppose a customer is selected at random. **Predict** the chance that he/she paid loan within the period.
+
+\(d\) What is the probability that a customer is a **default customer**, given that they **failed to pay** within the period?
+
+\(e\) What is the probability that a customer is a **non-default customer**, given that they **paid on time** within the period?
+
+4.11) **Fraud detection:** Two types of transactions are observed in an online payment service: fraudulent transactions (2%) and legitimate transactions (98%). It is known from prior experience that 80% of fraudulent transactions trigger an automated security alert, whereas only 5% of legitimate transactions trigger that same security alert.
+
+a\) If a randomly selected transaction triggers a security alert, what is the probability that the transaction is fraudulent?
+
+b\) If a randomly selected transaction does not trigger a security alert, what is the probability that the transaction is fraudulent? \
+
+4.12) [@lind2012,page 171] The Ludlow Wildcats baseball team, a minor league team in the Cleveland Indians organization, plays 70 percent of their games at night and 30 percent during the day. The team wins 50 percent of their night games and 90 percent of their day games. According to today’s newspaper, they won yesterday. What is the probability the game was played at night?
+
+4.13) [@lind2012,page 171] Dr. Stallter has been teaching basic statistics for many years. She knows that 80 percent of the students will complete the assigned problems. She has also determined that among those who do their assignments, 90 percent will pass the course. Among those students who do not do their homework, 60 percent will pass. Mike Fishbaugh took statistics last semester from Dr. Stallter and received a passing grade. What is the probability that he completed the assignments?
+
+4.14) [@anderson2011] A local bank reviewed its credit card policy with the intention of recalling some of its credit cards. In the past approximately 5% of cardholders defaulted, leaving the bank unable to collect the outstanding balance. Hence, management established a prior probability of .05 that any particular cardholder will default. The bank also found that the probability of missing a monthly payment is .20 for customers who do not default. Of course, the probability of missing a monthly payment for those who default is 1.
 
 a.  Given that a customer missed one or more monthly payments, compute the posterior probability that the customer will default.
 
 b.  The bank would like to recall its card if the probability that a customer will default is greater than .20. Should the bank recall its card if the customer misses a monthly payment? Why or why not?
 
-4.13) [@black2012]In a manufacturing plant, machine A produces 10% of a certain product, machine B produces 40% of this product, and machine C produces 50% of this product. Five percent of machine A products are defective, 12% of machine B products are defective, and 8% of machine C products are defective. The company inspector has just sampled a product from this plant and has found it to be defective. Determine the revised probabilities that the sampled product was produced by machine A,machine B, or machine C .
+4.15) [@black2012]In a manufacturing plant, machine A produces 10% of a certain product, machine B produces 40% of this product, and machine C produces 50% of this product. Five percent of machine A products are defective, 12% of machine B products are defective, and 8% of machine C products are defective. The company inspector has just sampled a product from this plant and has found it to be defective. Determine the revised probabilities that the sampled product was produced by machine A,machine B, or machine C .
 
-4.14) [@black2012] Suppose 70% of all companies are classified as small companies and the rest as large companies. Suppose further, 82% of large companies provide training to employees, but only 18% of small companies provide training. A company is randomly selected without knowing if it is a large or small company; however, it is determined that the company provides training to employees. What are the prior probabilities that the company is a large company or a small company? What are the revised probabilities that the company is large or small? Based on your analysis, what is the overall percentage of companies that offer training?
+4.16) [@black2012] Suppose 70% of all companies are classified as small companies and the rest as large companies. Suppose further, 82% of large companies provide training to employees, but only 18% of small companies provide training. A company is randomly selected without knowing if it is a large or small company; however, it is determined that the company provides training to employees. What are the prior probabilities that the company is a large company or a small company? What are the revised probabilities that the company is large or small? Based on your analysis, what is the overall percentage of companies that offer training?
 
-4.15) [@black2012] Alex, Alicia, and Juan fill orders in a fast-food restaurant. Alex incorrectly fills 20% of the orders he takes. Alicia incorrectly fills 12% of the orders she takes. Juan incorrectly fills 5% of the orders he takes. Alex fills 30% of all orders, Alicia fills 45% of all orders, and Juan fills 25% of all orders. An order has just been filled.
+4.17) [@black2012] Alex, Alicia, and Juan fill orders in a fast-food restaurant. Alex incorrectly fills 20% of the orders he takes. Alicia incorrectly fills 12% of the orders she takes. Juan incorrectly fills 5% of the orders he takes. Alex fills 30% of all orders, Alicia fills 45% of all orders, and Juan fills 25% of all orders. An order has just been filled.
 
 a.  What is the probability that Alicia filled the order?
 
@@ -576,7 +613,7 @@ B : a sample of water tested detects pollution,
 
 C : fishing is permitted.
 
-Assume P(A) = 0.3, P(B|A) = 0.75, P(B|A′) = 0.20, $P(C|A \cap B)$ = 0.20, $P(C|A′\cap B)$ = 0.15, $P(C|A \cap B′)$ = 0.80, and $P(C|A′ \cap B′)$ = 0.90.
+Assume P(A) = 0.3, P(B\|A) = 0.75, P(B\|A′) = 0.20, $P(C|A \cap B)$ = 0.20, $P(C|A′\cap B)$ = 0.15, $P(C|A \cap B′)$ = 0.80, and $P(C|A′ \cap B′)$ = 0.90.
 
 (a) Find $P(A \cap B \cap C)$.
 
@@ -585,17 +622,15 @@ Assume P(A) = 0.3, P(B|A) = 0.75, P(B|A′) = 0.20, $P(C|A \cap B)$ = 0.20, $P(C
 (c) Find P(C).
 
 (d) Find the probability that the river is polluted, given that fishing is permitted and the sample tested did not detect pollution.
-
 :::
-
 
 ## Random variables
 
 A **variable** is said to be **random** if its values are determined by a random experiment. In other word, **random variable** is a numerical description of the outcome of an experiment.
 
--   A random variable often denoted with an uppercase letter (say $X$)
+- A random variable often denoted with an uppercase letter (say $X$)
 
--   The value of a random variable is denoted with a lowercase letter (say $x$)
+- The value of a random variable is denoted with a lowercase letter (say $x$)
 
 **Illustration** Consider a random experiment of tossing a coin (fair/unfair) 2 times. Then the sample space is
 
