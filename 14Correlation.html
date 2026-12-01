@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.33">
+<meta name="generator" content="quarto-1.8.26">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -55,18 +55,19 @@ div.csl-indent {
 <link href="./13Chi_squaredTest.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-ea385d0e468b0dd5ea5bf0780b1290d9.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-bc185b5c5bdbcb35c2eb49d8a876ef70.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-ea385d0e468b0dd5ea5bf0780b1290d9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b758ccaa5987ceb1b75504551e579abf.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-961f8bf9c1420485e6797e09b61c9169.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-d34fd6fff26268bcce9b6be243d635dd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-961f8bf9c1420485e6797e09b61c9169.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d96163c2d8974e05b07dfc8f989b0b9f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-05dba9020e0531fd4394b547b0065ee0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-d96163c2d8974e05b07dfc8f989b0b9f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -112,7 +113,7 @@ const typesetMath = (el) => {
     var macros = [];
     for (var i = 0; i < mathElements.length; i++) {
       var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN") {
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
         window.katex.render(texText.data, mathElements[i], {
           displayMode: mathElements[i].classList.contains('display'),
           throwOnError: false,
@@ -499,7 +500,7 @@ window.Quarto = {
   <li><a href="#simple-linear-regression-slr" id="toc-simple-linear-regression-slr" class="nav-link" data-scroll-target="#simple-linear-regression-slr"><span class="header-section-number">14.6</span> Simple linear regression (SLR)</a>
   <ul class="collapse">
   <li><a href="#population-regression-function-prf" id="toc-population-regression-function-prf" class="nav-link" data-scroll-target="#population-regression-function-prf"><span class="header-section-number">14.6.1</span> <strong>Population regression function (PRF)</strong></a></li>
-  <li><a href="#ordinary-least-square-ols-estimate-of-ey_ix_i" id="toc-ordinary-least-square-ols-estimate-of-ey_ix_i" class="nav-link" data-scroll-target="#ordinary-least-square-ols-estimate-of-ey_ix_i"><span class="header-section-number">14.6.2</span> Ordinary least square (OLS) estimate of <span class="math inline">\(E(y_i/x_i)\)</span></a></li>
+  <li><a href="#ordinary-least-square-ols-estimate-of-ey_ix_i" id="toc-ordinary-least-square-ols-estimate-of-ey_ix_i" class="nav-link" data-scroll-target="#ordinary-least-square-ols-estimate-of-ey_ix_i"><span class="header-section-number">14.6.2</span> Ordinary least square (OLS) estimate of <span class="math inline">\(E(Y_i/x_i)\)</span></a></li>
   <li><a href="#point-prediction-of-y-for-a-give-x" id="toc-point-prediction-of-y-for-a-give-x" class="nav-link" data-scroll-target="#point-prediction-of-y-for-a-give-x"><span class="header-section-number">14.6.3</span> Point prediction of <span class="math inline">\(y\)</span> for a give <span class="math inline">\(x\)</span></a></li>
   <li><a href="#partition-of-sum-squares" id="toc-partition-of-sum-squares" class="nav-link" data-scroll-target="#partition-of-sum-squares"><span class="header-section-number">14.6.4</span> Partition of sum squares</a></li>
   <li><a href="#coefficient-of-determination-goodness-of-fit" id="toc-coefficient-of-determination-goodness-of-fit" class="nav-link" data-scroll-target="#coefficient-of-determination-goodness-of-fit"><span class="header-section-number">14.6.5</span> Coefficient of determination (Goodness of fit)</a></li>
@@ -700,7 +701,7 @@ Figure&nbsp;14.2: Sctter plot between X and Y
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Proof of <span class="math inline">\(-1\le\rho\le+1\)</span>
+<span class="screen-reader-only">Note</span>Proof of <span class="math inline">\(-1\le\rho\le+1\)</span>
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -722,7 +723,7 @@ Proof of <span class="math inline">\(-1\le\rho\le+1\)</span>
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Effect of change of origin and scale on <span class="math inline">\(\rho\)</span>
+<span class="screen-reader-only">Note</span>Effect of change of origin and scale on <span class="math inline">\(\rho\)</span>
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -1170,7 +1171,7 @@ Figure&nbsp;14.4: Effect of outlier on the sign of correlation coefficient (r)
 <p>From sample data we have to estimate <span class="math inline">\(E(y_i/x_i)\)</span> which is equivalent to estimate <span class="math inline">\(\beta_0\)</span> and <span class="math inline">\(\beta_1\)</span>.</p>
 </section>
 <section id="ordinary-least-square-ols-estimate-of-ey_ix_i" class="level3" data-number="14.6.2">
-<h3 data-number="14.6.2" class="anchored" data-anchor-id="ordinary-least-square-ols-estimate-of-ey_ix_i"><span class="header-section-number">14.6.2</span> Ordinary least square (OLS) estimate of <span class="math inline">\(E(y_i/x_i)\)</span></h3>
+<h3 data-number="14.6.2" class="anchored" data-anchor-id="ordinary-least-square-ols-estimate-of-ey_ix_i"><span class="header-section-number">14.6.2</span> Ordinary least square (OLS) estimate of <span class="math inline">\(E(Y_i/x_i)\)</span></h3>
 <p>Let we have <span class="math inline">\(n\)</span> pairs of sample data: <span class="math inline">\(\{X,Y\}=\{ (x_1,y_1), (x_2,y_2),..., (x_n, y_n) \}\)</span>. From the sample data suppose the <strong>estimated regression line of</strong> <span class="math inline">\(E(Y_i/x_i)\)</span> <strong>is</strong></p>
 <p><span class="math display">\[\hat y_i= \hat \beta_0+\hat \beta_1 x_i \hspace {10pt}; i=1,2,....,n\]</span></p>
 <p>So,</p>
@@ -1473,13 +1474,14 @@ Selvamuthu, Dharmaraja, and Dipayan Das. 2024. <em>Introduction to Probability, 
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
